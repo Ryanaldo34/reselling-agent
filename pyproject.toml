@@ -1,0 +1,19 @@
+[project]
+name = "selling-agent"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Ryan Monahan",email = "ryanaldo34@gmail.com"}
+]
+readme = "README.md"
+requires-python = "<4.0.0,>=3.10.0"
+dependencies = [
+    "langgraph (>=1.0.3,<2.0.0)",
+    "google-cloud-vision (>=3.11.0,<4.0.0)",
+    "langchain (>=1.0.8,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
